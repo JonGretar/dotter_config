@@ -28,6 +28,9 @@
 "git/ignore" = "~/.config/git/ignore"
 "git/gitconfig" = "~/.config/git/config"
 
+[ghostty.files]
+"ghostty/config" = "~/Library/Application Support/com.mitchellh.ghostty/config"
+
 [harlequin.files]
 "harlequin/harlequin.toml" = "~/Library/Application Support/harlequin/config.toml"
 
